@@ -1,0 +1,75 @@
+% Format dokumen: LaTeX
+\documentclass[a4paper,12pt]{article}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{tabularx}
+
+\geometry{
+    left=3cm,
+    right=3cm,
+    top=2cm,
+    bottom=2cm
+}
+
+% Menghilangkan indentasi seluruh paragraf
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ==========================================
+% KOP SURAT
+% ==========================================
+
+\noindent
+\begin{minipage}[c]{0.20\textwidth}
+    \centering
+    \includegraphics[
+        width=0.95\linewidth,
+        height=2.8cm,
+        keepaspectratio
+    ]{img/logo_unsoed_line.png}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.78\textwidth}
+    \centering
+
+    {\large\textbf{KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI}}\\[3pt]
+
+    {\large\textbf{UNIVERSITAS JENDERAL SOEDIRMAN}}\\[3pt]
+
+    {\large\textbf{FAKULTAS TEKNIK}}\\[3pt]
+
+    {\small
+    Jalan Mayor Jenderal Sungkono Km 5, Blater Purbalingga 53371\\
+    Telepon: (0281) 623 456, Fax: (0281) 623 457\\
+    Website: www.ft.unsoed.ac.id, Email: ft@unsoed.ac.id
+    }
+
+\end{minipage}
+
+\vspace{5pt}
+
+% Garis pembatas kop surat
+\noindent\rule{\textwidth}{1.5pt}
+
+% ==========================================
+% IDENTITAS DOKUMEN
+% ==========================================
+
+\begin{center}
+
+    Lorem Ipsum\\[3pt]
+
+    {\fontsize{17}{22}\selectfont
+    \textbf{TK24xxxx - Lorem Ipsum}}\\[5pt]
+
+    Program Studi Teknik Komputer\\
+    Semester xxx 20xx/20xx
+
+\end{center}
+
+\end{document}
